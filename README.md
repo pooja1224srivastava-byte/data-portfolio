@@ -1,49 +1,45 @@
 # 📊 Data Analyst Portfolio — Pooja Srivastava
 
-Aspiring Data Analyst with skills in Python, SQL, and visualization.  
-This repo contains end-to-end analyses with clear insights and business recommendations.
+Welcome to my **Data Analytics Portfolio**!  
+This repository contains hands-on data analysis projects I’ve completed using **Python, SQL, Excel, and Power BI**.  
+Each project includes data cleaning, visualization, insights, and business recommendations.
 
+---
 
-# Netflix Data Analysis (Portfolio Project)
+## 🧩 Projects
 
-## 🔍 Projects
+### 1. Netflix Data Analysis
+**Goal:** Analyze the Netflix catalog to understand content mix, top-producing countries, and viewing trends.  
+**Tools:** Python, Pandas, Matplotlib, Jupyter  
+**Key Insights:**
+- Content production increased significantly after 2016.  
+- USA and India dominate the content pipeline.  
+- Family-friendly and regional content have strong growth potential.  
+📁 [View Project](./netflix-analysis)
 
-### 1) Netflix Data Analysis (Python)
-**Goal:** Understand content mix, top countries, and growth trends  
-**Notebook:** [`netflix-analysis/notebooks/netflix_eda.ipynb`](netflix-analysis/notebooks/netflix_eda.ipynb)
+---
 
-**Highlights**
-- Movies dominate the catalog; mature ratings are most frequent.
-- US and India contribute the most titles.
-- Strong growth after 2016 aligned with global expansion.
+### 2. HR Attrition Analysis
+**Goal:** Identify the main factors contributing to employee attrition and provide HR insights.  
+**Tools:** Python, Pandas, Seaborn, Matplotlib  
+**Key Insights:**
+- Employees with overtime and lower job satisfaction are more likely to leave.  
+- Higher income and satisfaction reduce attrition risk.  
+📁 [View Project](./hr_attrition_analysis)
 
+---
 
+## 🛠️ Tools & Technologies
+- **Languages:** Python, SQL  
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn  
+- **Visualization:** Power BI, Excel  
+- **IDE:** Visual Studio Code, Jupyter Notebook  
 
-## Objective
-Analyze Netflix catalog to understand content mix, top producing countries, and trends.
+---
 
-## Tools
-Python, Pandas, NumPy, Matplotlib, Jupyter (in VS Code)
+## 🎯 About Me
+Aspiring Data Analyst skilled in **data cleaning, EDA, and visualization**.  
+Passionate about turning raw data into actionable business insights.
 
-## Project Structure
-```
-netflix-analysis/
-  data/               # put netflix_titles.csv here
-  notebooks/
-    netflix_eda.ipynb # run this notebook
-  outputs/            # save charts/exports
-  requirements.txt
-  .gitignore
-  README.md
-```
-## How to Run (VS Code)
-1. Open folder in VS Code.
-2. Create virtual env: `python -m venv .venv` then activate it (Windows: `.venv\Scripts\Activate`, macOS/Linux: `source .venv/bin/activate`).
-3. Install deps: `pip install -r requirements.txt`
-4. Open `notebooks/netflix_eda.ipynb` and run cells.
-5. Put `netflix_titles.csv` into `data/`.
-
-## Talking Points (Interview)
-- What business questions you answered (content mix, country focus, release trends).
-- How you cleaned data (nulls, date parsing, splitting multi-country fields).
-- Clear, actionable insights and potential recommendations.
+📫 **Contact:** [YourEmail@example.com]  
+🌐 **GitHub:** [github.com/pooja1224srivastava-byte](https://github.com/pooja1224srivastava-byte)
